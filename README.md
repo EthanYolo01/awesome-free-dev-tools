@@ -203,6 +203,7 @@ The most competitive category in 2026. Preference: **open, model-agnostic, repo-
 | **Letta** (ex-MemGPT) | [letta-ai/letta](https://github.com/letta-ai/letta) | Long-term agent memory. Stops “forgot everything after the context window” |
 | **Mem0** | [mem0ai/mem0](https://github.com/mem0ai/mem0) | Drop-in memory layer for any framework. Personalized, self-improving |
 | **OpenHands** (ex-OpenDevin) | [All-Hands-AI/OpenHands](https://github.com/All-Hands-AI/OpenHands) | Autonomous SWE agent: read, test, PR. Oldest large OSS project in this niche |
+| **ProPR** | [integry/propr](https://github.com/integry/propr) | Self-hosted GitHub issue-to-PR orchestration, with a separate Docker container and Git worktree per parallel coding-agent task. Free Apache-2.0 core; uses your provider credentials. |
 | ⭐ **Langfuse** | [langfuse.com](https://langfuse.com) · [langfuse/langfuse](https://github.com/langfuse/langfuse) | Open LLM/agent observability: traces, tokens, latency, evals. Self-host or cloud free tier. Install before production |
 
 ---
