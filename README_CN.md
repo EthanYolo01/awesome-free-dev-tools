@@ -203,6 +203,7 @@
 | **Letta**（原 MemGPT） | [letta-ai/letta](https://github.com/letta-ai/letta) | Agent 长期记忆。避免上下文窗口一满就失忆 |
 | **Mem0** | [mem0ai/mem0](https://github.com/mem0ai/mem0) | 可插进任意框架的记忆层。个性化、会自我更新 |
 | **OpenHands**（原 OpenDevin） | [All-Hands-AI/OpenHands](https://github.com/All-Hands-AI/OpenHands) | 自主软件工程 Agent：读代码、跑测试、提 PR。这个方向最早、社区最大的开源项目之一 |
+| **ProPR** | [integry/propr](https://github.com/integry/propr) | 可自托管的 GitHub 议题到拉取请求编排工具，为并行执行的每项编程智能体任务分配独立的 Docker 容器和 Git 工作树。Apache-2.0 核心免费，使用自己的服务凭据。 |
 | ⭐ **Langfuse** | [langfuse.com](https://langfuse.com) · [langfuse/langfuse](https://github.com/langfuse/langfuse) | 开源 LLM/Agent 可观测：链路、Token、延迟、评测。可自托管或用云端免费额度。上生产前几乎必装 |
 
 ---
