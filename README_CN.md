@@ -268,6 +268,8 @@ Vercel、Cloudflare 把生产形态的套件开源了 —— 拿来 fork，不�
 
 ## ⌨️ 终端 / Shell / CLI
 
+| **BloodKit** | [github.com/z99wE/BloodKit](https://github.com/z99wE/BloodKit) | 零依赖 CLI + GitHub Action，将 Blood 代码打包为带 JS/TS 绑定的 Wasm npm 模块，含 ABI 检查与 CI 发布校验（MIT） |
+
 | 项目 | 网站 / GitHub | 为什么在这里 |
 |---|---|---|
 | **Alacritty** | [alacritty.org](https://alacritty.org) | GPU 加速终端，纯文本配置，不堆功能 |
