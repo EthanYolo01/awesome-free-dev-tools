@@ -268,6 +268,8 @@ Vercel and Cloudflare open-sourced production-shaped kits — fork them; they ar
 
 ## ⌨️ Terminal / Shell / CLI
 
+| **BloodKit** | [github.com/z99wE/BloodKit](https://github.com/z99wE/BloodKit) | Zero-dep CLI + GitHub Action packaging Blood→Wasm npm modules with JS/TS bindings, ABI checks, CI release validation (MIT) |
+
 | Project | Site / GitHub | Why it is here |
 |---|---|---|
 | **Alacritty** | [alacritty.org](https://alacritty.org) | GPU terminal, plain-text config, no bloat |
